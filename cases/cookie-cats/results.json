@@ -1,0 +1,39 @@
+{
+  "n": {
+    "gate_30": 44700,
+    "gate_40": 45489
+  },
+  "srm_p_value": 0.008607987810836262,
+  "retention_1": {
+    "gate_30": 0.4482,
+    "gate_40": 0.4423,
+    "diff_pts": -0.59,
+    "rel_diff_pct": -1.3,
+    "ci95_pts": [
+      -1.24,
+      0.06
+    ],
+    "p_value": 0.0744,
+    "prob_gate_30_better": 0.962
+  },
+  "retention_7": {
+    "gate_30": 0.1902,
+    "gate_40": 0.182,
+    "diff_pts": -0.82,
+    "rel_diff_pct": -4.3,
+    "ci95_pts": [
+      -1.33,
+      -0.31
+    ],
+    "p_value": 0.0016,
+    "prob_gate_30_better": 0.999
+  },
+  "game_rounds": {
+    "median_gate_30": 17.0,
+    "median_gate_40": 16.0,
+    "mann_whitney_p": 0.0502,
+    "max": 49854,
+    "never_played_share": 0.0443
+  },
+  "planned_n_per_arm_for_1pt_day7": 23687
+}

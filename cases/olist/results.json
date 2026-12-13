@@ -1,0 +1,317 @@
+{
+  "delivered_orders": 96470,
+  "buyers": 93350,
+  "gmv_brl": 13220249,
+  "late_share": 0.0677,
+  "avg_review_late": 2.27,
+  "avg_review_on_time": 4.29,
+  "median_days_vs_promise": -12.0,
+  "yoy_aug": {
+    "gmv": 0.512,
+    "buyers": 0.534,
+    "orders_per_buyer": -0.012,
+    "aov": -0.002
+  },
+  "monthly": [
+    {
+      "month": "2017-01",
+      "buyers": 718,
+      "orders_per_buyer": 1.0446,
+      "aov": 149.0645,
+      "gmv": 111798.36,
+      "late_share": 0.0293,
+      "avg_review": 4.1991
+    },
+    {
+      "month": "2017-02",
+      "buyers": 1630,
+      "orders_per_buyer": 1.0141,
+      "aov": 141.6959,
+      "gmv": 234223.4,
+      "late_share": 0.0296,
+      "avg_review": 4.2027
+    },
+    {
+      "month": "2017-03",
+      "buyers": 2508,
+      "orders_per_buyer": 1.0152,
+      "aov": 141.0836,
+      "gmv": 359198.85,
+      "late_share": 0.0456,
+      "avg_review": 4.1874
+    },
+    {
+      "month": "2017-04",
+      "buyers": 2274,
+      "orders_per_buyer": 1.0128,
+      "aov": 147.9243,
+      "gmv": 340669.68,
+      "late_share": 0.0656,
+      "avg_review": 4.1376
+    },
+    {
+      "month": "2017-05",
+      "buyers": 3478,
+      "orders_per_buyer": 1.0193,
+      "aov": 137.9857,
+      "gmv": 489159.25,
+      "late_share": 0.0299,
+      "avg_review": 4.2383
+    },
+    {
+      "month": "2017-06",
+      "buyers": 3076,
+      "orders_per_buyer": 1.0192,
+      "aov": 134.5848,
+      "gmv": 421923.37,
+      "late_share": 0.0303,
+      "avg_review": 4.2229
+    },
+    {
+      "month": "2017-07",
+      "buyers": 3802,
+      "orders_per_buyer": 1.0184,
+      "aov": 124.3813,
+      "gmv": 481604.52,
+      "late_share": 0.0279,
+      "avg_review": 4.2584
+    },
+    {
+      "month": "2017-08",
+      "buyers": 4114,
+      "orders_per_buyer": 1.0192,
+      "aov": 132.2918,
+      "gmv": 554699.7,
+      "late_share": 0.0291,
+      "avg_review": 4.3115
+    },
+    {
+      "month": "2017-09",
+      "buyers": 4083,
+      "orders_per_buyer": 1.0164,
+      "aov": 146.3614,
+      "gmv": 607399.67,
+      "late_share": 0.0439,
+      "avg_review": 4.2675
+    },
+    {
+      "month": "2017-10",
+      "buyers": 4417,
+      "orders_per_buyer": 1.0138,
+      "aov": 144.7628,
+      "gmv": 648247.65,
+      "late_share": 0.0418,
+      "avg_review": 4.2052
+    },
+    {
+      "month": "2017-11",
+      "buyers": 7182,
+      "orders_per_buyer": 1.0148,
+      "aov": 135.517,
+      "gmv": 987648.07,
+      "late_share": 0.124,
+      "avg_review": 3.9887
+    },
+    {
+      "month": "2017-12",
+      "buyers": 5450,
+      "orders_per_buyer": 1.0116,
+      "aov": 131.6948,
+      "gmv": 726033.19,
+      "late_share": 0.0746,
+      "avg_review": 4.0895
+    },
+    {
+      "month": "2018-01",
+      "buyers": 6974,
+      "orders_per_buyer": 1.0136,
+      "aov": 130.8028,
+      "gmv": 924645.0,
+      "late_share": 0.057,
+      "avg_review": 4.1087
+    },
+    {
+      "month": "2018-02",
+      "buyers": 6400,
+      "orders_per_buyer": 1.0242,
+      "aov": 126.0774,
+      "gmv": 826437.13,
+      "late_share": 0.1413,
+      "avg_review": 3.8817
+    },
+    {
+      "month": "2018-03",
+      "buyers": 6914,
+      "orders_per_buyer": 1.0129,
+      "aov": 136.1354,
+      "gmv": 953356.25,
+      "late_share": 0.1896,
+      "avg_review": 3.8133
+    },
+    {
+      "month": "2018-04",
+      "buyers": 6744,
+      "orders_per_buyer": 1.008,
+      "aov": 143.2089,
+      "gmv": 973534.09,
+      "late_share": 0.045,
+      "avg_review": 4.2062
+    },
+    {
+      "month": "2018-05",
+      "buyers": 6693,
+      "orders_per_buyer": 1.0084,
+      "aov": 144.8429,
+      "gmv": 977544.69,
+      "late_share": 0.0656,
+      "avg_review": 4.2362
+    },
+    {
+      "month": "2018-06",
+      "buyers": 6058,
+      "orders_per_buyer": 1.0063,
+      "aov": 140.353,
+      "gmv": 855591.97,
+      "late_share": 0.0116,
+      "avg_review": 4.3073
+    },
+    {
+      "month": "2018-07",
+      "buyers": 6097,
+      "orders_per_buyer": 1.0097,
+      "aov": 140.9172,
+      "gmv": 867486.47,
+      "late_share": 0.0338,
+      "avg_review": 4.3178
+    },
+    {
+      "month": "2018-08",
+      "buyers": 6310,
+      "orders_per_buyer": 1.0065,
+      "aov": 132.0385,
+      "gmv": 838576.64,
+      "late_share": 0.0619,
+      "avg_review": 4.3103
+    }
+  ],
+  "review_by_lateness": [
+    {
+      "bucket": "10+ days early",
+      "orders": 61523,
+      "avg_review": 4.3235,
+      "bad_review_share": 0.0886
+    },
+    {
+      "bucket": "5-9 days early",
+      "orders": 20032,
+      "avg_review": 4.2565,
+      "bad_review_share": 0.0955
+    },
+    {
+      "bucket": "0-4 days early",
+      "orders": 7888,
+      "avg_review": 4.1207,
+      "bad_review_share": 0.1132
+    },
+    {
+      "bucket": "1-3 days late",
+      "orders": 1852,
+      "avg_review": 3.291,
+      "bad_review_share": 0.3218
+    },
+    {
+      "bucket": "4-7 days late",
+      "orders": 1748,
+      "avg_review": 2.1055,
+      "bad_review_share": 0.6756
+    },
+    {
+      "bucket": "8+ days late",
+      "orders": 2781,
+      "avg_review": 1.6976,
+      "bad_review_share": 0.7918
+    }
+  ],
+  "repeat": {
+    "on_time_first_order": 0.0304,
+    "late_first_order": 0.025,
+    "buyers_on_time": 86996,
+    "buyers_late": 6354,
+    "rel_diff_pct": -17.6,
+    "p_value": 0.0159
+  },
+  "late_by_state": [
+    {
+      "state": "CE",
+      "orders": 1279,
+      "late_share": 0.1376,
+      "avg_review": 3.9419
+    },
+    {
+      "state": "BA",
+      "orders": 3256,
+      "late_share": 0.1216,
+      "avg_review": 3.93
+    },
+    {
+      "state": "RJ",
+      "orders": 12350,
+      "late_share": 0.1211,
+      "avg_review": 3.9651
+    },
+    {
+      "state": "ES",
+      "orders": 1995,
+      "late_share": 0.1073,
+      "avg_review": 4.0797
+    },
+    {
+      "state": "PE",
+      "orders": 1593,
+      "late_share": 0.096,
+      "avg_review": 4.083
+    },
+    {
+      "state": "SC",
+      "orders": 3546,
+      "late_share": 0.0821,
+      "avg_review": 4.1333
+    },
+    {
+      "state": "GO",
+      "orders": 1957,
+      "late_share": 0.0654,
+      "avg_review": 4.1043
+    },
+    {
+      "state": "RS",
+      "orders": 5344,
+      "late_share": 0.0608,
+      "avg_review": 4.1856
+    },
+    {
+      "state": "DF",
+      "orders": 2080,
+      "late_share": 0.0567,
+      "avg_review": 4.1338
+    },
+    {
+      "state": "MG",
+      "orders": 11354,
+      "late_share": 0.0457,
+      "avg_review": 4.1925
+    },
+    {
+      "state": "SP",
+      "orders": 40494,
+      "late_share": 0.0449,
+      "avg_review": 4.2465
+    },
+    {
+      "state": "PR",
+      "orders": 4923,
+      "late_share": 0.0404,
+      "avg_review": 4.2396
+    }
+  ]
+}
